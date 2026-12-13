@@ -1,0 +1,7 @@
+[
+  {"id":"00000000000000000000000000000001","subject":"Mathematics","prompt":"I treated (a + b)^2 as a^2 + b^2.","correction":"Expand both factors. The middle terms add up to 2ab."},
+  {"id":"00000000000000000000000000000002","subject":"Mathematics","prompt":"I averaged percentages without checking the group sizes.","correction":"Add the successful counts and divide by the combined total."},
+  {"id":"00000000000000000000000000000003","subject":"Programming","prompt":"My loop skipped the last valid element.","correction":"Check the first and last indices with a one-element list before testing a longer list."},
+  {"id":"00000000000000000000000000000004","subject":"Programming","prompt":"I shared a list between two objects and an edit affected both.","correction":"Decide whether the objects should share state. Copy the list when each object needs its own version."},
+  {"id":"00000000000000000000000000000005","subject":"English","prompt":"I used 'their' when introducing something that exists.","correction":"Use 'there is' or 'there are' to introduce something. 'Their' shows possession."}
+]
