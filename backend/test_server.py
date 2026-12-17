@@ -1,4 +1,4 @@
-"""Check the Android sync contract against an isolated SQLite database."""
+
 
 import json
 from http.server import ThreadingHTTPServer

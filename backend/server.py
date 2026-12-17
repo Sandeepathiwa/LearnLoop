@@ -1,4 +1,4 @@
-"""LearnLoop local sync server. Run with Python 3.10 or later."""
+
 
 import argparse
 from contextlib import closing
@@ -96,7 +96,7 @@ class SyncHandler(BaseHTTPRequestHandler):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='LearnLoop local sync server. Run with Python 3.10 or later.')
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--database", type=Path, default=Path(__file__).with_name("learnloop.sqlite"))
     args = parser.parse_args()

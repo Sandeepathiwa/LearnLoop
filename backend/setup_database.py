@@ -1,4 +1,4 @@
-"""Create or verify the LearnLoop SQLite database."""
+
 
 import argparse
 from contextlib import closing
@@ -16,7 +16,7 @@ def initialize(database):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description='Create or verify the LearnLoop SQLite database.')
     parser.add_argument("--database", type=Path, default=BACKEND / "learnloop.sqlite")
     parser.add_argument("--demo", action="store_true", help="Insert the five sample study records")
     args = parser.parse_args()
